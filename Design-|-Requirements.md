@@ -1,12 +1,25 @@
 # Features
-* authentication (oAuth2)
-* set status (e.g., online, offline, away, etc.)
-* send and receive Messages (including attaching files/images/etc.)
+* Authentication
+> * oAuth2
+* Status
+> * online, offline, away, etc.
+* Servers
+> * discover available servers
+> * join or Leave server
+* Server Channels
+> * discover available channels on a server
+> * join or Leave channel
+> * mute channel
+* Messages
 > * direct messages
-> * group messages
-* edit sent messages
-* react to messages (i.e., emojis)
-* manage friends list
-* receive notifications when friends change their status (e.g,, online, offline, etc.)
-* configure profile (e.g., name, phone, photo, etc.)
-* configure preferences (.e.g, audio devices, camera, theme, etc.)
+> * channel messages
+> * edit sent messages
+> * react to messages (e.g., emojis)
+* Friend List
+> * manage friend list
+> * see status of friends
+> * receive notifications when friends change their status
+* Profile
+> * manage profile - name, phone, photo, etc.
+* Preferences
+> * manage preferences - audio devices, camera, theme, etc.
