@@ -6,6 +6,9 @@ Palaver is a highly-scalable and highly-resilient distributed platform for sendi
 ## Infrastructure Design
 Palaver is built on an event-driven architecture and utilizes a diverse selection of technology to achieve the best possible balance of performance, scalability and resiliency.
 
+![Design Overview](https://github.com/waymirec/palaver/blob/main/overview.png)
+
+
 ### Kafka
 Apache Kafka is an open-source distributed streaming platform developed by the Apache Software Foundation. It is designed to handle high-throughput, fault-tolerant, and real-time data streaming at scale. Kafka acts as a publish-subscribe messaging system that allows applications to send, store, and process streams of records in a fault-tolerant manner.
 
