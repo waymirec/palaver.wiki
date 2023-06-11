@@ -4,10 +4,13 @@ Palaver is built on an event-driven architecture and utilizes a diverse selectio
 ![Design Overview](https://github.com/waymirec/palaver/blob/main/overview.png)
 
 
+## Technology Stack
+
 ### Kafka
 Apache Kafka is an open-source distributed streaming platform developed by the Apache Software Foundation. It is designed to handle high-throughput, fault-tolerant, and real-time data streaming at scale. Kafka acts as a publish-subscribe messaging system that allows applications to send, store, and process streams of records in a fault-tolerant manner.
 
 Apache Kafka is widely used in a range of applications, including real-time analytics, data pipelines, event-driven architectures, log aggregation, messaging systems, and microservices. Its high throughput, fault tolerance, and support for real-time stream processing make it a popular choice for building scalable and responsive data streaming solutions.
+
 
 
 ### Cassandra DB
@@ -16,12 +19,14 @@ Cassandra DB, or Apache Cassandra, is a highly scalable, distributed, and decent
 Cassandra is commonly used in scenarios that involve large-scale data storage and high write and read throughput requirements, such as in real-time analytics, time-series data, messaging systems, and applications with globally distributed users. It provides flexibility, scalability, and fault tolerance, making it a popular choice for handling big data challenges.
 
 
+
 ### Redis
 Redis is an open-source, in-memory data structure store that is commonly used as a database, cache, and message broker. It stands for Remote Dictionary Server and is known for its speed, versatility, and simplicity. Redis stores data primarily in RAM, allowing for fast read and write operations.
 
 Redis has a rich set of commands and offers client libraries for various programming languages. It is highly flexible and can be used in standalone instances or as part of a larger distributed system. Redis also supports persistence options, such as snapshotting and write-ahead logging, to ensure data durability.
 
 Overall, Redis is a powerful and versatile tool that provides fast in-memory data storage and processing, making it popular for a wide range of applications that require speed, scalability, and real-time data handling.
+
 
 
 ### Keycloak
