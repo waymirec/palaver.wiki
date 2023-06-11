@@ -1,4 +1,2 @@
 # Palaver
-## Messaging Platform
-### Distributed, Highly Scalable, Resilient
-
+A highly-scalable and resilient distributed messaging platform
