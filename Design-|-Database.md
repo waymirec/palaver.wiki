@@ -1,3 +1,3 @@
-# Resource Permissions
+# Resource Authorizations
 
-![Resource Permissions](https://github.com/waymirec/palaver/blob/main/permissions.png)
+![Resource Authorizations](https://github.com/waymirec/palaver/blob/main/permissions.png)
