@@ -12,6 +12,10 @@ Apache Kafka is an open-source distributed streaming platform developed by the A
 Apache Kafka is widely used in a range of applications, including real-time analytics, data pipelines, event-driven architectures, log aggregation, messaging systems, and microservices. Its high throughput, fault tolerance, and support for real-time stream processing make it a popular choice for building scalable and responsive data streaming solutions.
 
 
+### RabbitMQ
+RabbitMQ is an open-source message-broker software (sometimes referred to as message-oriented middleware) that acts as an intermediary for messaging protocols. It provides a common platform for sending and receiving messages by using queues. Messages can be queued until a receiving application is ready to process them, which enables asynchronous processing and can help decouple parts of a system. The software supports various messaging patterns including point-to-point, publish-subscribe, and request-reply. It is built on the Erlang programming language and provides support for a variety of client libraries and developer tools.
+
+
 
 ### Cassandra DB
 Cassandra DB, or Apache Cassandra, is a highly scalable, distributed, and decentralized NoSQL database. It was initially developed at Facebook and later open-sourced and managed by the Apache Software Foundation. Cassandra is designed to handle large volumes of data across multiple commodity servers, providing high availability, fault tolerance, and linear scalability.
